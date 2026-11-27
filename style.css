@@ -1,0 +1,213 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  background: #f3f6fb;
+  color: #202b3c;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header */
+.hero {
+  display: block;
+  width: 100%;
+  padding: 38px 18px;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(135deg, #234c83, #467bb5);
+}
+
+.hero h1 {
+  max-width: 900px;
+  margin: 8px auto;
+  font-size: clamp(1.5rem, 4vw, 2.4rem);
+}
+
+.hero p {
+  margin: 8px auto;
+}
+
+.eyebrow {
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+/* Main container: satu kolom */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: min(100% - 28px, 900px);
+  margin: 24px auto;
+}
+
+/* Semua kartu dipaksa menjadi block dan full-width */
+.card {
+  display: block;
+  flex: 0 0 auto;
+  width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  padding: 24px;
+  margin: 0;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(34, 52, 74, 0.07);
+  border: 1px solid #e5eaf2;
+  overflow-wrap: anywhere;
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #234c83;
+}
+
+h3 {
+  margin-bottom: 8px;
+}
+
+/* Form fields */
+label {
+  display: block;
+  width: 100%;
+  font-weight: 600;
+  margin: 12px 0 5px;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #ccd5e2;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #ffffff;
+  color: inherit;
+}
+
+button {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 10px 16px;
+  background: #2d6099;
+  color: #ffffff;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  margin: 8px 0 4px;
+}
+
+button:hover {
+  filter: brightness(0.94);
+}
+
+.secondary {
+  background: #64748b;
+}
+
+/* Input, select, tombol pada grup tetap ditumpuk vertikal */
+.inline {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.inline input,
+.inline select,
+.inline button {
+  width: 100%;
+  margin: 0;
+}
+
+/* Pesan dan elemen latihan */
+.notice {
+  padding: 10px;
+  border-radius: 8px;
+  min-height: 8px;
+}
+
+.success {
+  background: #e5f7eb;
+  color: #20643b;
+}
+
+.error {
+  background: #fff0ef;
+  color: #a32d2d;
+}
+
+.highlight {
+  color: #173f75;
+  background: #e6f1ff;
+  border-left: 4px solid #3478c8;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.teks-besar {
+  font-size: 1.4rem;
+}
+
+.selesai span {
+  text-decoration: line-through;
+  color: #687386;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.small {
+  font-size: 0.9rem;
+  color: #687386;
+}
+
+.hidden {
+  display: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+footer {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 25px;
+  color: #65758b;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 600px) {
+  .container {
+    width: calc(100% - 20px);
+  }
+
+  .card {
+    padding: 18px;
+  }
+}

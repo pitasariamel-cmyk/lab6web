@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab6Web Amel — DOM dan Event Handling</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">PEMROGRAMAN WEB • PERTEMUAN 10</p>
+    <h1>Praktikum 6: JavaScript DOM &amp; Event Handling</h1>
+    <p>Latihan manipulasi DOM, event, validasi form, dan interaksi pengguna.</p>
+  </header>
+  <main class="container">
+    <section class="card" id="latihan1">
+      <h2>Latihan 1 — Mengubah teks dengan DOM</h2>
+      <h3 id="judul">Latihan DOM</h3>
+      <p id="pesan">Belum ada tindakan.</p>
+      <button id="tombolAksi" type="button">Ubah teks</button>
+    </section>
+    <section class="card" id="latihan2">
+      <h2>Latihan 2 — Event Click</h2>
+      <p id="pesanKlik">Klik tombol untuk menampilkan waktu.</p>
+      <button id="tombolKlik" type="button">Klik Saya</button>
+    </section>
+    <section class="card" id="latihan3">
+      <h2>Latihan 3 — Mengubah kelas dan gaya CSS</h2>
+      <p id="teksGaya">Klik tombol untuk mengubah tampilan paragraf ini.</p>
+      <button id="tombolGaya" type="button">Toggle tampilan</button>
+    </section>
+    <section class="card" id="latihan4">
+      <h2>Latihan 4 — Event Input dan penghitung karakter</h2>
+      <label for="namaInput">Nama (maksimal 40 karakter)</label>
+      <input type="text" id="namaInput" maxlength="40" placeholder="Ketik nama di sini">
+      <p>Jumlah karakter: <strong id="jumlahKarakter">0</strong>/40</p>
+    </section>
+    <section class="card" id="latihan5">
+      <h2>Latihan 5 — Validasi form pendaftaran</h2>
+      <form id="formPendaftaran" novalidate>
+        <label for="nama">Nama lengkap</label><input id="nama" name="nama" type="text" placeholder="Nama lengkap">
+        <label for="email">Email</label><input id="email" name="email" type="email" placeholder="nama@email.com">
+        <label for="usia">Usia (17–100)</label><input id="usia" name="usia" type="number" min="17" max="100" placeholder="Usia">
+        <button type="submit">Periksa data</button>
+      </form>
+      <p id="pesanForm" class="notice" aria-live="polite"></p>
+    </section>
+    <section class="card" id="latihan6">
+      <h2>Latihan 6 — Daftar tugas (To-do List)</h2>
+      <div class="inline"><label class="sr-only" for="inputTugas">Tugas baru</label><input id="inputTugas" type="text" placeholder="Tulis tugas baru"><button id="tambahTugas" type="button">Tambah</button></div>
+      <p id="pesanTugas" aria-live="polite"></p><ul id="daftarTugas"></ul>
+    </section>
+    <section class="card" id="miniProject">
+      <h2>Mini Project — Form Pendaftaran Workshop</h2>
+      <p>Isi formulir berikut. Form memeriksa data, menampilkan ringkasan, dan dapat direset.</p>
+      <form id="formWorkshop" novalidate>
+        <label for="namaWorkshop">Nama peserta</label><input id="namaWorkshop" type="text" maxlength="60" placeholder="Nama peserta">
+        <p class="small">Karakter nama: <span id="counterWorkshop">0</span>/60</p>
+        <label for="emailWorkshop">Email</label><input id="emailWorkshop" type="email" placeholder="nama@email.com">
+        <label for="sesiWorkshop">Pilih sesi</label>
+        <select id="sesiWorkshop"><option value="">-- Pilih sesi --</option><option>Web Development — 09.00</option><option>UI/UX — 13.00</option><option>JavaScript — 15.00</option></select>
+        <p id="pilihanSesi" class="small">Sesi yang dipilih akan ditampilkan di sini.</p>
+        <div class="inline"><button type="submit">Daftar Workshop</button><button type="reset" class="secondary">Reset</button></div>
+      </form>
+      <div id="hasilWorkshop" class="notice" aria-live="polite"></div>
+    </section>
+    <section class="card" id="eksperimen">
+      <h2>Eksperimen Mandiri</h2>
+      <h3>Eksperimen 3 — Event change</h3>
+      <label for="dropdownEksperimen">Pilih topik</label><select id="dropdownEksperimen"><option value="">-- Pilih --</option><option>DOM</option><option>Event Handling</option><option>Validasi Form</option></select>
+      <p id="hasilDropdown" aria-live="polite">Belum ada pilihan.</p>
+      <h3>Eksperimen 4 — Hide/show paragraf</h3>
+      <p id="paragrafToggle">Paragraf ini dapat disembunyikan atau ditampilkan.</p><button id="toggleParagraf" type="button">Sembunyikan / tampilkan</button>
+      <h3>Eksperimen 5 — Script di head tanpa defer</h3>
+  </main>
+  <footer>Praktikum 6 • JavaScript DOM &amp; Event Handling</footer>
+</body>
+</html>
